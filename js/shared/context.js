@@ -3,7 +3,7 @@ import REVEAL from '../lib/reveal.js';
 
 /* ADD SEPARATOR ELEMENT IN DROPDOWN -------------------------------------------------------------------------------- */
 
-CREATE.createElement('._30wJO3MC4x-I1OWpy1TAeE', '._2oAiZidGyUxL-hfupFDQ2m._2U_Y7A-0lddoJdrJBvf8JE', ['.zehnContextSeparator'], { placement: 'before' });
+CREATE.createElement('.AWM2T-sfNd0-', '.S7ceo4XABGY-.Q2zb0pHdqR0-', ['.zehnContextSeparator'], { placement: 'before' });
 
 
 
@@ -16,28 +16,28 @@ CREATE.createElement('._30wJO3MC4x-I1OWpy1TAeE', '._2oAiZidGyUxL-hfupFDQ2m._2U_Y
 
 /* REVEAL CONTEXT --------------------------------------------------------------------------------------------------- */
 
-REVEAL.addRevealClass('._2EstNjFIIZm_WUSKm5Wt7n', [
-  '._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:not(.contextMenuUnselectable, .disabled)' // CONTEXT ENTRY
+REVEAL.addRevealClass('.n2n5yuvfD-s-', [
+  '._76JQCA2LSJ0-.contextMenuItem:not(.contextMenuUnselectable, .disabled)' // CONTEXT ENTRY
 ], [
   'zehnRevealRipple'
 ]);
 
-REVEAL.revealSelf('._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem.zehnReveal');
+REVEAL.revealSelf('._76JQCA2LSJ0-.contextMenuItem.zehnReveal');
 
 /* REVEAL DROPDOWN -------------------------------------------------------------------------------------------------- */
 
-REVEAL.addRevealClass('._30wJO3MC4x-I1OWpy1TAeE', [
-  '._2oAiZidGyUxL-hfupFDQ2m:not(._2U_Y7A-0lddoJdrJBvf8JE, ._1Sa12sphmVOOs0on58tDn7)' // DROPDOWN ENTRY
+REVEAL.addRevealClass('.AWM2T-sfNd0-', [
+  '.S7ceo4XABGY-:not(.Q2zb0pHdqR0-, .HqQV85GkSvw-)' // DROPDOWN ENTRY
 ], [
   'zehnRevealRipple'
 ]);
 
-REVEAL.revealSelf('._2oAiZidGyUxL-hfupFDQ2m.zehnReveal');
+REVEAL.revealSelf('.S7ceo4XABGY-.zehnReveal');
 
-REVEAL.addRevealClass('._1PUg8GjnBeN7rBK-dcyQFl', [
-  '._20oF9tLSfptitLraDOp6X6' // DROPDOWN ENTRY
+REVEAL.addRevealClass('._3jpwJsAoUYI-', [
+  '._1ogKYNGwSuc-' // DROPDOWN ENTRY
 ], [
   'zehnRevealRipple'
 ]);
 
-REVEAL.revealSelf('._20oF9tLSfptitLraDOp6X6.zehnReveal');
+REVEAL.revealSelf('._1ogKYNGwSuc-.zehnReveal');

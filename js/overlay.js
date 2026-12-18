@@ -5,8 +5,8 @@ import REVEAL from './lib/reveal.js';
 
 /* MOVE OVERLAY BUTTONS --------------------------------------------------------------------------------------------- */
 
-MOVE.moveElement('._3b_pllMxcr_an1aQ5goWvB', '.fi6UDkxJq66MLo2z9wabQ', [
-  '._3OzkVrQFFPv0aV41N4MrHV' // OVERLAY BUTTONS
+MOVE.moveElement('._8ZdEUsSJfZk-', '._5WeQYVbKKuQ-', [
+  '.l0j46SFqDDI-' // OVERLAY BUTTONS
 ], { placement: 'prepend' });
 
 
@@ -20,8 +20,8 @@ MOVE.moveElement('._3b_pllMxcr_an1aQ5goWvB', '.fi6UDkxJq66MLo2z9wabQ', [
 
 /* REVEAL OVERLAY --------------------------------------------------------------------------------------------------- */
 
-REVEAL.addRevealClass('.fi6UDkxJq66MLo2z9wabQ', [
-  '._3ZLaTxSHxeGcoKlIy_-Z0L' // APP BUTTONS
+REVEAL.addRevealClass('._5WeQYVbKKuQ-', [
+  '.-FZZ36f15k8-' // APP BUTTONS
 ]);
 
-REVEAL.revealInner('.fi6UDkxJq66MLo2z9wabQ');
+REVEAL.revealInner('._5WeQYVbKKuQ-');

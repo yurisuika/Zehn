@@ -155,10 +155,10 @@ MOVE.moveElement('.MultiUserChat', '.chatRoomOptions', [
 /* MOVE GROUP CHAT BROADCAST BUTTON INTO HEADER --------------------------------------------------------------------- */
 
 MOVE.moveElement('.MultiUserChat', '.chatRoomOptions', [
-  '.doGxCBJrGimabHm365bOV' // YULE LOG
+  '._03FKMznkSnU-' // YULE LOG
 ], { placement: 'prepend' });
 CREATE.createIconContainer('.MultiUserChat', '.broadcastInfoContainer .thumbnail', ['.zehnBroadcastPlaceholderWrapper'], ['.zehnIcon']);
-CREATE.createIconContainer('.MultiUserChat', '.doGxCBJrGimabHm365bOV', ['.zehnBroadcastPreviewWrapper'], ['.zehnIcon']);
+CREATE.createIconContainer('.MultiUserChat', '._03FKMznkSnU-', ['.zehnBroadcastPreviewWrapper'], ['.zehnIcon']);
 
 /* WRAP POPOUT SVG -------------------------------------------------------------------------------------------------- */
 
@@ -166,7 +166,7 @@ CREATE.createContainer('.msg', '.chatImageURL', ['.zehnEmbedLinkWrapper']);
 
 /* WRAP EMOTICON ADD SVG -------------------------------------------------------------------------------------------- */
 
-CREATE.createContainer('.msg', '._2FJUPOjT7afeB0125mqdQt', ['.zehnAddEmoticon']);
+CREATE.createContainer('.msg', '.NGsh1AjXLo4-', ['.zehnAddEmoticon']);
 
 /* COPY BROADCAST VOLUME SLIDER TO VARIABLE ------------------------------------------------------------------------- */
 
@@ -207,22 +207,22 @@ FIND.findRootsAndTargets('.BroadcastVolumeSlider', '.BroadcastVolumeSlider_Thumb
 /* REVEAL BROADCAST CONTEXT MENU ------------------------------------------------------------------------------------ */
 
 REVEAL.addRevealClass('.STV_BroadcastSettingsPanel', [
-  '._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:not(.contextMenuUnselectable, .disabled)' // CONTEXT ENTRY
+  '._76JQCA2LSJ0-.contextMenuItem:not(.contextMenuUnselectable, .disabled)' // CONTEXT ENTRY
 ], [
   'zehnRevealRipple'
 ]);
 
-REVEAL.revealSelf('.STV_BroadcastSettingsPanel ._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem.zehnReveal');
+REVEAL.revealSelf('.STV_BroadcastSettingsPanel ._76JQCA2LSJ0-.contextMenuItem.zehnReveal');
 
 /* REVEAL BROADCAST SETTINGS MENU ----------------------------------------------------------------------------------- */
 
-REVEAL.addRevealClass('._10UNx2XXsFmsHb86RCyofu', [
-  '._2Qsf4rHzNzK6Z3UYN7tOFx' // VIDEO
+REVEAL.addRevealClass('.LzRinklSJ-4-', [
+  '._2uk-hbrhKFI-' // VIDEO
 ], [
   'zehnRevealRipple'
 ]);
 
-REVEAL.revealSelf('._10UNx2XXsFmsHb86RCyofu ._2Qsf4rHzNzK6Z3UYN7tOFx.zehnReveal');
+REVEAL.revealSelf('.LzRinklSJ-4- ._2uk-hbrhKFI-.zehnReveal');
 
 /* REVEAL FRIENDS --------------------------------------------------------------------------------------------------- */
 
@@ -257,7 +257,7 @@ REVEAL.revealSelf('.FriendsListContent .zehnReveal');
 /* REVEAL CHAT TABS ------------------------------------------------------------------------------------------------- */
 
 REVEAL.addRevealClass('.titleBarContainer.ChatTabs', [
-  '._3f1rJf0BU79ub9YR2KihaT' // CHAT TAB CONTAINER
+  '._3FQwjlIgi7w-' // CHAT TAB CONTAINER
 ], [
   'zehnRevealBackgroundOnly'
 ]);
@@ -268,7 +268,7 @@ REVEAL.revealInner('.ChatTabs');
 
 REVEAL.addRevealClass('.chatHeader', [
   '.broadcastInfoContainer .thumbnail', // STREAM
-  '.doGxCBJrGimabHm365bOV', // STREAM YULE
+  '._03FKMznkSnU-', // STREAM YULE
   '.chatRoomButton.ManageNotifications', // NOTIFICATION SETTINGS
   '.chatRoomButton.InviteToGroupChat', // INVITE TO GROUP CHAT
   '.chatRoomButton.GroupChatSettings', // GROUP CHAT SETTINGS
@@ -302,8 +302,8 @@ REVEAL.addRevealClass('.chatWindow', [
   '.ChatMessageOpenGraph', // OPENGRAPH EMBED
   '.SteamPublishedFile', // PUBLISH FILE MEBED
   '.CommunityBroadcastWatch', // COMMUNITY WATCH EMBED
-  '._2_QSE1Nit6wrabY5ZgDZOz', // STORE EMBED
-  '._1JZstfJ6jCBChXx0ZDwfpR', // FAILED STORE EMBED
+  '.cZtAKlCrM9w-', // STORE EMBED
+  '.iWg9TflETpM-', // FAILED STORE EMBED
   '.BroadcastSection', // BROADCAST
   '.BroadcastContainerSection', // ???
   '.BroadcastDetailsSection' // BROADCAST DETAILS
@@ -317,8 +317,8 @@ REVEAL.revealSelf('.ChatMessageInvite', 300);
 REVEAL.revealSelf('.ChatMessageOpenGraph', 300);
 REVEAL.revealSelf('.SteamPublishedFile', 300);
 REVEAL.revealSelf('.CommunityBroadcastWatch', 300);
-REVEAL.revealSelf('._2_QSE1Nit6wrabY5ZgDZOz', 300);
-REVEAL.revealSelf('._1JZstfJ6jCBChXx0ZDwfpR', 300);
+REVEAL.revealSelf('.cZtAKlCrM9w-', 300);
+REVEAL.revealSelf('.iWg9TflETpM-', 300);
 REVEAL.revealSelf('.BroadcastSection', 300);
 REVEAL.revealSelf('.BroadcastContainerSection', 300);
 REVEAL.revealSelf('.BroadcastDetailsSection', 300);
