@@ -5,24 +5,9 @@ html {
   background-color: var(--zehn-color-base) !important;
 }
 
-// CHAT + FRIENDS
-html.friendsui-container {
-  background-color: var(--zehn-color-base) !important;
-}
-
-// LIBRARY + LOGIN
-html.Rp8QOGJ2DypeDniMnRBhr {
-  background-color: var(--zehn-color-base) !important;
-}
-
 // OVERLAY
-html.Rp8QOGJ2DypeDniMnRBhr:has(._3b_pllMxcr_an1aQ5goWvB) {
+html.sLdtmSh8EWA-:has(._8ZdEUsSJfZk-) {
   background-color: var(--zehn-color-backdrop) !important;
-}
-
-// OVERLAY TIMELINE
-html:has(.OverlayTimeline) {
-  background-color: transparent !important;
 }
 
 // OVERLAY MODALS
@@ -30,97 +15,57 @@ html:has(.OverlayTimeline) {
   background: var(--zehn-color-dialog) !important;
 }
 
+// STUFF THAT SHOULDN'T HAVE A BACKGROUND
+// OVERLAY TIMELINE
+html:has(.OverlayTimeline),
 // BROWSER CONTENT
-.oHNgIzAySfCEOayCBwsg5 .Hfu72R4zufzljeNatNJIO {
-  background: transparent !important;
-}
-
+.pVHSQ5VubKM- .h1VWjPrmvNM-,
 // BROADCAST
-html:has(._3t4AGpHmFth4qnMdNTgSXR) {
-  background: transparent !important;
-}
-
+html:has(.Npa0vk7dqwA-),
 // FIND BOX
-html:has(._1xLWmfPlWGV47FujycPN_c) {
-  background: transparent !important;
-}
-
+html:has(.CleTskjN3U4-),
 // BPM MAIN MENU
-html:not([class]):has(._3vzvOyI0h9mIihOEtO6wZ2) {
-  background-color: transparent !important;
-}
-
+html:not([class]):has(.vmUN9Pgmwks-),
 // BPM QUICK ACCESS
-html:not([class]):has(._3DHXr5yONRuNdsrNwBiEm5) {
+html:not([class]):has(.z-7owsLBLxU-) {
   background-color: transparent !important;
 }
 
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+html.dwmx {
+  --window-background: var(--zehn-transparency-effects-acrylic-color-base);
+}
 
-
-
-
-
-
-
-
-
-
-// DWMX BACKGROUNDS ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+// STUFF THAT SHOULD BE TRANSPARENT FOR BLUR IF YOU WANT IT
 // LIBRARY
-.dwmx.MillenniumWindow_MainSteamWindow {
-  background: var(--zehn-transparency-effects-acrylic-color-base) !important;
-}
-
+html.MillenniumWindow_MainSteamWindow,
+// LIBRARY + LOGIN
+html.sLdtmSh8EWA-,
 // SETTINGS
-.dwmx.MillenniumWindow_Settings {
-  background: var(--zehn-transparency-effects-acrylic-color-base) !important;
-}
-
+html.MillenniumWindow_Settings,
 // GAME PROPERTIES
-.dwmx.MillenniumWindow_GameProperties {
-  background: var(--zehn-transparency-effects-acrylic-color-base) !important;
-}
-
+html.MillenniumWindow_GameProperties,
 // GROUP CHAT SETTINGS
-.dwmx.LegacyPopup:has(.xSTLmzylFJdIfak7ZdhuA) {
-  background: var(--zehn-transparency-effects-acrylic-color-base) !important;
-}
-
+html.LegacyPopup:has(.WGEaJmueUJc-),
 // FRIENDS SETTINGS
-.dwmx.ModalDialogPopup.LegacyPopup:has(.PageListColumn) {
-  background-color: var(--zehn-transparency-effects-acrylic-color-base) !important;
-}
-
-// FRIENDS LIST - DOESN'T WORK
-.dwmx.MillenniumWindow_FriendsList.friendsui-container {
-  // background-color: var(--zehn-transparency-effects-acrylic-color-base) !important;
-}
-
-// CHAT - DOESN'T WORK
-.dwmx.MillenniumWindow_FriendChatWindow.friendsui-container {
-  // background-color: var(--zehn-transparency-effects-acrylic-color-base) !important;
-}
-
-// NOTES - DOESN'T WORK
-.dwmx.ModalDialogPopup:has(.PageListColumn) {
-  // background-color: var(--zehn-transparency-effects-acrylic-color-base) !important;
-}
-
+html.ModalDialogPopup.LegacyPopup:has(.PageListColumn),
 // BROWSER
-.dwmx.ModalDialogPopup:has(.TabbedPopupBrowser) {
-  background: var(--zehn-transparency-effects-acrylic-color-base) !important;
-}
-
+html.ModalDialogPopup:has(.TabbedPopupBrowser),
 // SERVERS
-.dwmx.ModalDialogPopup:has(._2HQkJiiv6Bt1JagAPfUpnV) {
-  background: var(--zehn-transparency-effects-acrylic-color-base) !important;
+html.ModalDialogPopup:has(:is(.ykOJkGTeR48-, .vp9TDeJKe0w-)) {
+  background: var(--window-background, var(--zehn-color-base)) !important;
 }
 
-// NOTIFICATION - DOESN'T WORK
-.dwmx:has(.zXrpABNQHpWKgSzqnGl) {
-  // background: var(--zehn-transparency-effects-acrylic-color-base) !important;
+// STUFF THAT DOESN'T WORK W/ DWMX BUT IT WOULD BE NICE IF IT DID
+html.friendsui-container,
+// FRIENDS LIST
+html.MillenniumWindow_FriendsList.friendsui-container,
+// CHAT
+html.MillenniumWindow_FriendChatWindow.friendsui-container,
+// NOTES (ALSO OVERRIDES SETTINGS)
+html.ModalDialogPopup:has(.PageListColumn),
+// NOTIFICATION
+html:has(.zXrpABNQHpWKgSzqnGl) {
+  // background: var(--window-background, var(--zehn-color-base)) !important;
 }
 
 // ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -149,13 +94,13 @@ body {
 // POPUP
 body.ModalDialogBody:not(:has(.OverlayTimeline)),
 // OVERLAY POPUP
-body._1UJDmU3N-pkv7oTJ_Zf9nK:not(:has(.OverlayTimeline)),
+body:not(:has(.OverlayTimeline)):is(.w-5ayFdZbvw-, ._68Ebf3RFJvI-, .SxNtKCK28Es-),
 // LIBRARY AND MORE (NOT OVERLAY/BPM)
-body.QsvsRVwbsApgKt1MhM0fz:not(:has(._3b_pllMxcr_an1aQ5goWvB, ._2Y_MrEdtYx5M51OJoFSLB)),
+body.-HhHG-lwjG4-:not(:has(._8ZdEUsSJfZk-, .vqj2C0UU6TI-)),
 // FRIENDS / CHAT
 .friendsui-container body:not(.HoverPopupBody, .HoverfriendHover, .miniProfileHover),
 // CONTROLLER SETTINGS (NOT BPM)
-body.l25AfossKXBOZGYoty0tM:not(.QsvsRVwbsApgKt1MhM0fz) {
+body.kBIL-0iNhLM-:not(.-HhHG-lwjG4-) {
   border: var(--zehn-size-border) solid var(--window-border) !important;
 }
 
@@ -170,7 +115,7 @@ body.zXrpABNQHpWKgSzqnGlL {
 }
 
 // BROADCAST
-._3t4AGpHmFth4qnMdNTgSXR {
+.Npa0vk7dqwA- {
   border: none !important;
 }
 
@@ -194,17 +139,17 @@ body.zXrpABNQHpWKgSzqnGlL {
 // SETTINGS AND NOTES
 body.ModalDialogBody:has(.PageListColumn),
 // SERVERS
-body.ModalDialogBody:has(._2rxrVvbku0AC8Qbequ4-z9),
+body.ModalDialogBody:has(.UWswVkYOJ1w-),
 // OVERLAY POPUP
 // body._1UJDmU3N-pkv7oTJ_Zf9nK:not(:has(.OverlayTimeline)),
-body._1UJDmU3N-pkv7oTJ_Zf9nK:has(.TabbedPopupBrowser),
-body._1UJDmU3N-pkv7oTJ_Zf9nK:has(.OverlayBrowser_Browser),
-body._1UJDmU3N-pkv7oTJ_Zf9nK:has(.OverlayBrowser_Guides),
-body._1UJDmU3N-pkv7oTJ_Zf9nK:has(.OverlayBrowser_Discussions),
-body._1UJDmU3N-pkv7oTJ_Zf9nK:has(.OverlayBrowser_DLC),
-body._1UJDmU3N-pkv7oTJ_Zf9nK:has(.OverlayTimer),
+body:has(.TabbedPopupBrowser):is(.w-5ayFdZbvw-, ._68Ebf3RFJvI-, .SxNtKCK28Es-),
+body:has(.OverlayBrowser_Browser):is(.w-5ayFdZbvw-, ._68Ebf3RFJvI-, .SxNtKCK28Es-),
+body:has(.OverlayBrowser_Guides):is(.w-5ayFdZbvw-, ._68Ebf3RFJvI-, .SxNtKCK28Es-),
+body:has(.OverlayBrowser_Discussions):is(.w-5ayFdZbvw-, ._68Ebf3RFJvI-, .SxNtKCK28Es-),
+body:has(.OverlayBrowser_DLC):is(.w-5ayFdZbvw-, ._68Ebf3RFJvI-, .SxNtKCK28Es-),
+body:has(.OverlayTimer):is(.w-5ayFdZbvw-, ._68Ebf3RFJvI-, .SxNtKCK28Es-),
 // LIBRARY AND MORE (NOT BPM/CONTROLLER SETTINGS OR OVERLAY)
-body.QsvsRVwbsApgKt1MhM0fz:not(.l25AfossKXBOZGYoty0tM, :has(._3b_pllMxcr_an1aQ5goWvB)),
+body.-HhHG-lwjG4-:not(.kBIL-0iNhLM-, :has(._8ZdEUsSJfZk-)),
 // FRIENDS / CHAT
 .friendsui-container body:not(.HoverPopupBody, .HoverfriendHover, .miniProfileHover),
 // NOTIFICATION
@@ -310,7 +255,7 @@ body,
   display: none !important;
 }
 
-._3Z7VQ1IMk4E3HsHvrkLNgo .title-area-highlight {
+.d6lC1DgobB8- .title-area-highlight {
   height: var(--zehn-size-mavbar) !important;
   min-height: var(--zehn-size-navbar) !important;
   max-height: var(--zehn-size-navbar) !important;
@@ -358,7 +303,7 @@ body,
 }
 
 // BACKDROP IN EXPORT
-dialog._32QRvPPBL733SpNR9x0Gp3::backdrop {
+dialog.djO4HBSaVEk-::backdrop {
   background: transparent !important;
 }
 
