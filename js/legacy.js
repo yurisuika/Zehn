@@ -9,11 +9,11 @@ import REVEAL from './lib/reveal.js';
 
 /* ADD ICON ELEMENTS TO GROUP CHAT SETTINGS PAGELIST ---------------------------------------------------------------- */
 
-CREATE.createIconTextContainer('.LegacyPopup', '._2YV0m3IRCNOoUV9YhJNFnV', ['.zehnPagelist'], ['.zehnIcon']);
+CREATE.createIconTextContainer('.LegacyPopup', '.GW0ArmTPqBI-', ['.zehnPagelist'], ['.zehnIcon']);
 
 /* WRAP LEAVE GROUP CHAT TEXT --------------------------------------------------------------------------------------- */
 
-CREATE.createTextWrapper('.LegacyPopup', '._1NqKTWvxtFgflRlqLTtv7e', ['.zehnLeave']);
+CREATE.createTextWrapper('.LegacyPopup', '._37Np8Tty-3A-', ['.zehnLeave']);
 
 /* NOTIFICATION SETTINGS MOVE INTO TITLEBAR ------------------------------------------------------------------------- */
 
@@ -32,12 +32,12 @@ MOVE.moveElement('.LegacyPopup', '.ChatRoomNotificationSettingsDialog > .DialogC
 
 /* REVEAL GROUP CHAT SETTINGS --------------------------------------------------------------------------------------- */
 
-REVEAL.addRevealClass('.xSTLmzylFJdIfak7ZdhuA', [
-  '._2YV0m3IRCNOoUV9YhJNFnV', // LIST ENTRY
-  '._1NqKTWvxtFgflRlqLTtv7e' // LEAVE
+REVEAL.addRevealClass('.WGEaJmueUJc-', [
+  '.GW0ArmTPqBI-', // LIST ENTRY
+  '._37Np8Tty-3A-' // LEAVE
 ], [
   'zehnRevealBackgroundOnly',
   'zehnRevealRipple'
 ]);
 
-REVEAL.revealInner('.xSTLmzylFJdIfak7ZdhuA');
+REVEAL.revealInner('.WGEaJmueUJc-');

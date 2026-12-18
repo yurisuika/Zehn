@@ -7,7 +7,7 @@ import REVEAL from './lib/reveal.js';
 
 /* ADD SEPARATOR ELEMENT IN NOTIFICATIONS DROPDOWN ------------------------------------------------------------------ */
 
-CREATE.createElement('._1UgM1Pm8SbTWX7_2f-crGt', '.MCa4RMSvWJwwWjcZP2wTT', ['.zehnContextSeparator'], { placement: 'after' });
+CREATE.createElement('.utQL2z8t8js-', '.JX7h-dItcEs-', ['.zehnContextSeparator'], { placement: 'after' });
 
 /* MOVE SUPERNAV AND ROOT MENU LIST ITEMS INTO CONTAINERS ----------------------------------------------------------- */
 
@@ -24,7 +24,7 @@ CREATE.createIconContainer('.Help_Root_Menu', '.contextMenuItem', ['.zehnRootMen
 
 /* OPEN MILLENNIUM SETTINGS ----------------------------------------------------------------------------------------- */
 
-FIND.findRootsAndTargets('.Steam_Root_Menu', '._2EstNjFIIZm_WUSKm5Wt7n .contextMenuItem:nth-of-type(7)', (root, millenniumEntry) => {
+FIND.findRootsAndTargets('.Steam_Root_Menu', '.n2n5yuvfD-s- .contextMenuItem:nth-of-type(7)', (root, millenniumEntry) => {
   const CH = new BroadcastChannel('millennium-settings-sync');
 
   document.addEventListener('click', (e) => {
@@ -48,7 +48,7 @@ FIND.findRootsAndTargets('.Steam_Root_Menu', '._2EstNjFIIZm_WUSKm5Wt7n .contextM
 
 /* REVEAL NOTIFICATION MENU ----------------------------------------------------------------------------------------- */
 
-REVEAL.addRevealClass('._2EstNjFIIZm_WUSKm5Wt7n', [
+REVEAL.addRevealClass('.n2n5yuvfD-s-', [
   '.QFW0BtI4l77AFmv1xLAkx', // ALL
   '._3B8wRA4H7e_oSksYNqpSPv', // STANDARD
   '._25gii5r23MmAqXvLZj24tK', // PINNED WEB

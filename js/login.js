@@ -6,4 +6,4 @@ import KOSMOS from './lib/kosmos.js';
 
 /* STARS ON LOGIN --------------------------------------------------------------------------------------------------- */
 
-KOSMOS.stars('.VZ6x_grhNkIYJG__jEEyp');
+KOSMOS.stars('.nDeyaiwwOlE-');

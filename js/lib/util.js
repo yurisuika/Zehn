@@ -299,14 +299,14 @@ function createTooltipButton(rootSelector, targetSelector, nameSelectors, callba
       if (outerPosition) return;
 
       outerPosition = document.createElement('div');
-      outerPosition.className = '_2_lmTz0tA4NOSle5WaO1PZ'; // HoverPositionOuter
+      outerPosition.className = '_4XPgNWVf7Kk-'; // HoverPositionOuter
       outerPosition.setAttribute('popover', 'manual');
 
       position = document.createElement('div');
-      position.className = '_3vg1vYU7iTWqONciv9cuJN'; // HoverPosition
+      position.className = 'j-9OlMX1FS8-'; // HoverPosition
 
       tooltip = document.createElement('div');
-      tooltip.className = '_2FxbHJzYoH024ko7zqcJOf'; // TextToolTip
+      tooltip.className = 'sT2QLMTaLYc-'; // TextToolTip
       tooltip.setAttribute('role', 'tooltip');
       syncTooltipText();
 
@@ -323,7 +323,7 @@ function createTooltipButton(rootSelector, targetSelector, nameSelectors, callba
       readyTimer = setTimeout(() => {
         requestAnimationFrame(() => {
           if (position === CURRENT_POSITION && outerPosition?.isConnected) {
-            CURRENT_POSITION.classList.add('_1Ye_0niF2UqB8uQTbm8B6B'); // Ready
+            CURRENT_POSITION.classList.add('LOM2GWvX6DQ-'); // Ready
           }
         });
       }, 300);

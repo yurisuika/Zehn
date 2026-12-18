@@ -14,39 +14,39 @@ CREATE.createContainer('.FriendPicker', '.FriendPicker_ChosenFriend .SVGIcon_X_L
 
 /* MOVE SCREENSHOT ELEMENTS ----------------------------------------------------------------------------------------- */
 
-MOVE.moveElement('._2p9h7sf5EGrEVlsWxtvUPH', '.DKXVRVBokaW_Xxo6kyKq0', [
-  '._3-jI6bR_mj4JCTwXNFFuuL' // SCREENSHOT CAPTION
+MOVE.moveElement('.ud7CNjXN20U-', '.nCoYldoFN5w-', [
+  '.c3hFAzrBO8E-' // SCREENSHOT CAPTION
 ]);
-MOVE.moveElement('._2p9h7sf5EGrEVlsWxtvUPH', '._1gvujtNl7v7FpJK6kaMeKZ', [
-  '._2yt71EY8-YdWa8dBEE1DAW' // ARTWORK DESCRIPTION
+MOVE.moveElement('.ud7CNjXN20U-', '._26fh2dCQRNs-', [
+  '.O3vM9Si6PLI-' // ARTWORK DESCRIPTION
 ]);
 
 /* MOVE NOTES DELETE BUTTON ----------------------------------------------------------------------------------------- */
 
-MOVE.moveElement('._1AL7l2CN6z-vuLfp1iCLa', '.LCeIT0gmFTY8fdfaVgk4j', [
-  '._1fu6xumTI1nCY5wc6FG_N2 .tool-tip-source' // NOTES DELETE
+MOVE.moveElement('.Zb5eJWEsiSs-', '.sV-VHki-2o0-', [
+  '.OEdv4TCAhEw- .tool-tip-source' // NOTES DELETE
 ], { shouldObserve: true, placement: 'prepend' });
 
 /* ADD ICON ELEMENTS TO CLOCK BUTTONS-------------------------------------------------------------------------------- */
 
-CREATE.createIconTextContainer('.jSQQl34mj8a4NOKubD6AT', '.HijmccPB1BKyhOwhX1EVl', ['.zehnClock'], ['.zehnIcon']);
+CREATE.createIconTextContainer('.Kpr1I0UjeI8-', '._6zj1EJeADnw-', ['.zehnClock'], ['.zehnIcon']);
 
 /* MOVE BROWSER TABS INTO TITLEBAR ---------------------------------------------------------------------------------- */
 
 MOVE.moveElement('._1UJDmU3N-pkv7oTJ_Zf9nK', '.TabbedPopupBrowser .TitleBar.title-area', [
-  '.aqvbkhC1ejt4s8QvWA-c5' // BROWSER TABS
+  '.bJe5vGhEE30-' // BROWSER TABS
 ], { placement: 'prepend' });
 MOVE.moveElement('._1UJDmU3N-pkv7oTJ_Zf9nK', '.OverlayBrowser_Browser .TitleBar.title-area', [
-  '.aqvbkhC1ejt4s8QvWA-c5' // BROWSER TABS
+  '.bJe5vGhEE30-' // BROWSER TABS
 ], { placement: 'prepend' });
 
 /* ADD ICON ELEMENTS TO GROUP CHAT SETTINGS PAGELIST ---------------------------------------------------------------- */
 
-CREATE.createIconTextContainer('.LegacyPopup', '._2YV0m3IRCNOoUV9YhJNFnV', ['.zehnPagelist'], ['.zehnIcon']);
+CREATE.createIconTextContainer('.LegacyPopup', '.GW0ArmTPqBI-', ['.zehnPagelist'], ['.zehnIcon']);
 
 /* WRAP LEAVE GROUP CHAT TEXT --------------------------------------------------------------------------------------- */
 
-CREATE.createTextWrapper('.LegacyPopup', '._1NqKTWvxtFgflRlqLTtv7e', ['.zehnLeave']);
+CREATE.createTextWrapper('.LegacyPopup', '._37Np8Tty-3A-', ['.zehnLeave']);
 
 /* NOTIFICATION SETTINGS MOVE INTO TITLEBAR ------------------------------------------------------------------------- */
 
@@ -65,76 +65,76 @@ MOVE.moveElement('.LegacyPopup', '.ChatRoomNotificationSettingsDialog > .DialogC
 
 /* REVEAL MEDIA CONTROLBAR ------------------------------------------------------------------------------------------ */
 
-REVEAL.addRevealClass('.YzIcpcz4oFx-nndxro5jE', [
-  '._28eIRmQ229ntDIyQXTn3Ub.QE3sHW9puNTAjiRDY71Xy._32Lfwcdolc3ByZWItfR3ni', // BUTTONS
-  '._36KTbApKz0VLY9Q6lGt4aH' // SEARCH
+REVEAL.addRevealClass('.rsRuk1J11Tk-', [
+  '.DC-f4I-fz5I-.Jas3Hp3fn2A-.niFxGOEOod0-', // BUTTONS
+  '.VaFyiTEL6FQ-' // SEARCH
 ]);
 
-REVEAL.revealInner('._21_rrXIoZ7yQbc0u7rhvkP');
+REVEAL.revealInner('.ASeGpOxEMuk-');
 
 /* REVEAL MEDIA PHASELIST ------------------------------------------------------------------------------------------- */
 
-REVEAL.addRevealClass('.I7UVqVNnVzbkYXnHmvqS2', [
-  '.uCBCZOATxD3vzPCGUgDEp' // BUTTONS
+REVEAL.addRevealClass('.R1WSk6o4kqI-', [
+  '.sGzirgkJ0pI-' // BUTTONS
 ], [
   'zehnRevealBorderOnly'
 ]);
 
-REVEAL.revealSelf('.uCBCZOATxD3vzPCGUgDEp', 300);
+REVEAL.revealSelf('.sGzirgkJ0pI-', 300);
 
 /* REVEAL CLOCK/TIMER ----------------------------------------------------------------------------------------------- */
 
-REVEAL.addRevealClass('._2j-W28YC1xAizcE7x9KkDT', [
+REVEAL.addRevealClass('.J9eok4bFebo-', [
   '.DialogButton' // BUTTONS
 ]);
 
-REVEAL.revealInner('._2j-W28YC1xAizcE7x9KkDT');
+REVEAL.revealInner('.J9eok4bFebo-');
 
 /* REVEAL BROWSER URL BAR ------------------------------------------------------------------------------------------- */
 
-REVEAL.addRevealClass('._26Gmfe09NRsnF7eprTZYdY', [
-  '._1W55urU2WazGofFzN0_jHB .DialogInput_Wrapper', // INPUT WRAPPER
-  '._1W55urU2WazGofFzN0_jHB:not(:has(input))' // NO INPUT
+REVEAL.addRevealClass('._2Yu5V-q6G-I-', [
+  '._950jsipmLZs- .DialogInput_Wrapper', // INPUT WRAPPER
+  '._950jsipmLZs-:not(:has(input))' // NO INPUT
 ], [
   'zehnRevealBorderOnly'
 ]);
 
-REVEAL.addRevealClass('._26Gmfe09NRsnF7eprTZYdY', [
-  '._2UTNf-Ec4o5_3LPJtc2u7M._1oXr_GpvIgjHasLyU3tBn', // BUTTONS
+REVEAL.addRevealClass('._2Yu5V-q6G-I-', [
+  '.HHoawg0Vg0w-.YXmLEa-EW6U-', // BUTTONS
   '.extensions-bar-container .extension-button' // EXTENDIUM
 ]);
 
-REVEAL.revealInner('._26Gmfe09NRsnF7eprTZYdY');
+REVEAL.revealInner('._2Yu5V-q6G-I-');
 
 /* REVEAL BROWSER TABS ---------------------------------------------------------------------------------------------- */
 
-REVEAL.addRevealClass('._290hvyptb3mP0rOSaapjgZ', [
-  '.aqvbkhC1ejt4s8QvWA-c5' // TAB CONTAINER
+REVEAL.addRevealClass('._6J4IoMdn1MI-', [
+  '.bJe5vGhEE30-' // TAB CONTAINER
 ], [
   'zehnRevealBackgroundOnly'
 ]);
 
-REVEAL.revealSelf('.aqvbkhC1ejt4s8QvWA-c5');
+REVEAL.revealSelf('.bJe5vGhEE30-');
 
 /* REVEAL SERVERS --------------------------------------------------------------------------------------------------- */
 
-REVEAL.addRevealClass('._341mdPDkZV7JkbIxGBREsd', [
+REVEAL.addRevealClass('.Vv1AjynMxqM-', [
   '.DialogButton' // FOOTER BUTTONS
 ]);
 
-REVEAL.revealInner('._341mdPDkZV7JkbIxGBREsd');
+REVEAL.revealInner('.Vv1AjynMxqM-');
 
 /* REVEAL GROUP CHAT SETTINGS --------------------------------------------------------------------------------------- */
 
-REVEAL.addRevealClass('.xSTLmzylFJdIfak7ZdhuA', [
-  '._2YV0m3IRCNOoUV9YhJNFnV', // LIST ENTRY
-  '._1NqKTWvxtFgflRlqLTtv7e' // LEAVE
+REVEAL.addRevealClass('.WGEaJmueUJc-', [
+  '.GW0ArmTPqBI-', // LIST ENTRY
+  '._37Np8Tty-3A-' // LEAVE
 ], [
   'zehnRevealBackgroundOnly',
   'zehnRevealRipple'
 ]);
 
-REVEAL.revealInner('.xSTLmzylFJdIfak7ZdhuA');
+REVEAL.revealInner('.WGEaJmueUJc-');
 
 /* REVEAL EXTENDIUM PANELS ------------------------------------------------------------------------------------------ */
 

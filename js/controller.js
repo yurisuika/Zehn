@@ -9,22 +9,22 @@ import REVEAL from './lib/reveal.js';
 
 /* REVEAL CONTROLLER SETTINGS --------------------------------------------------------------------------------------- */
 
-REVEAL.addRevealClass('._2oua5ZJCOVQf0Vwgk7teo', [
-  '._3glxw5rYlV6DTRgH3dHWPD' // LIST ENTRY
+REVEAL.addRevealClass('.VREd26ASVCk-', [
+  '.ItMVzjEfmKY-' // LIST ENTRY
 ], [
   'zehnRevealBackgroundOnly',
   'zehnRevealRipple'
 ]);
 
-REVEAL.revealInner('._2oua5ZJCOVQf0Vwgk7teo');
+REVEAL.revealInner('.VREd26ASVCk-');
 
 
 /* REVEAL CONTROLLER SETTINGS CONTEXT ------------------------------------------------------------------------------- */
 
-REVEAL.addRevealClass('.uWT-cMCXkxiyxcSs9UA-0 .oZw50c4oJ6-r0HP8UWv25', [
-  '._34o03-8cUc3fQX1u650c0L.contextMenuItem:not(.disabled)' // CONTEXT ENTRY
+REVEAL.addRevealClass('._8DByIe8Ea8E- .OFr-eEHnljA-', [
+  '.O19fZ13-A5w-.contextMenuItem:not(.disabled)' // CONTEXT ENTRY
 ], [
   'zehnRevealRipple'
 ]);
 
-REVEAL.revealSelf('._34o03-8cUc3fQX1u650c0L.contextMenuItem:not(.disabled)');
+REVEAL.revealSelf('.O19fZ13-A5w-.contextMenuItem:not(.disabled)');
