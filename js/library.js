@@ -182,11 +182,11 @@ let localTooltipGameActivity = await LOCALIZATION.localize(LOCALIZATION_JSON, CU
 let localTooltipGameCommunity = await LOCALIZATION.localize(LOCALIZATION_JSON, CURRENT_LANG, "Tooltip_Game_Community");
 let localTooltipGameDetails = await LOCALIZATION.localize(LOCALIZATION_JSON, CURRENT_LANG, "Tooltip_Game_Details");
 CREATE.createTooltipButton('.-HhHG-lwjG4-', '._6Skb7ujdQCY-.Aq5NYlWgszU- .gEMzlQsynR0-', ['.zehnToggleDetails', '.zehnButton', '.zehnReveal', '.zehnToggled'], togglePage, { placement: 'prepend', activeTooltipText: localTooltipGameDetails, inactiveTooltipText: localTooltipGameDetails }); // STICKY DETAILS
-CREATE.createTooltipButton('.-HhHG-lwjG4-', '._3VQUewWB8g6Z5qB4C7dGFr.Rt1W3uXgXFk- .gEMzlQsynR0-', ['.zehnToggleDetails', '.zehnButton', '.zehnReveal', '.zehnToggled'], togglePage, { placement: 'prepend', activeTooltipText: localTooltipGameDetails, inactiveTooltipText: localTooltipGameDetails }); // DETAILS
+CREATE.createTooltipButton('.-HhHG-lwjG4-', '.CejrUD0B-k8-.Rt1W3uXgXFk- .gEMzlQsynR0-', ['.zehnToggleDetails', '.zehnButton', '.zehnReveal', '.zehnToggled'], togglePage, { placement: 'prepend', activeTooltipText: localTooltipGameDetails, inactiveTooltipText: localTooltipGameDetails }); // DETAILS
 CREATE.createTooltipButton('.-HhHG-lwjG4-', '._6Skb7ujdQCY-.Aq5NYlWgszU- .gEMzlQsynR0-', ['.zehnToggleCommunity', '.zehnButton', '.zehnReveal'], togglePage, { placement: 'prepend', activeTooltipText: localTooltipGameCommunity, inactiveTooltipText: localTooltipGameCommunity }); // STICKY COMMUNITY
-CREATE.createTooltipButton('.-HhHG-lwjG4-', '._3VQUewWB8g6Z5qB4C7dGFr.Rt1W3uXgXFk- .gEMzlQsynR0-', ['.zehnToggleCommunity', '.zehnButton', '.zehnReveal'], togglePage, { placement: 'prepend', activeTooltipText: localTooltipGameCommunity, inactiveTooltipText: localTooltipGameCommunity }); // COMMUNITY
+CREATE.createTooltipButton('.-HhHG-lwjG4-', '.CejrUD0B-k8-.Rt1W3uXgXFk- .gEMzlQsynR0-', ['.zehnToggleCommunity', '.zehnButton', '.zehnReveal'], togglePage, { placement: 'prepend', activeTooltipText: localTooltipGameCommunity, inactiveTooltipText: localTooltipGameCommunity }); // COMMUNITY
 CREATE.createTooltipButton('.-HhHG-lwjG4-', '._6Skb7ujdQCY-.Aq5NYlWgszU- .gEMzlQsynR0-', ['.zehnToggleActivity', '.zehnButton', '.zehnReveal'], togglePage, { placement: 'prepend', activeTooltipText: localTooltipGameActivity, inactiveTooltipText: localTooltipGameActivity }); // STICKY ACTIVITY
-CREATE.createTooltipButton('.-HhHG-lwjG4-', '._3VQUewWB8g6Z5qB4C7dGFr.Rt1W3uXgXFk- .gEMzlQsynR0-', ['.zehnToggleActivity', '.zehnButton', '.zehnReveal'], togglePage, { placement: 'prepend', activeTooltipText: localTooltipGameActivity, inactiveTooltipText: localTooltipGameActivity }); // ACTIVITY
+CREATE.createTooltipButton('.-HhHG-lwjG4-', '.CejrUD0B-k8-.Rt1W3uXgXFk- .gEMzlQsynR0-', ['.zehnToggleActivity', '.zehnButton', '.zehnReveal'], togglePage, { placement: 'prepend', activeTooltipText: localTooltipGameActivity, inactiveTooltipText: localTooltipGameActivity }); // ACTIVITY
 
 /* WRAP NAVIGATION CONTROLS FOR BACKGROUND -------------------------------------------------------------------------- */
 
@@ -265,7 +265,7 @@ function toggleLinks(root, target, button) {
 let localTooltipGameLinksCollapse = await LOCALIZATION.localize(LOCALIZATION_JSON, CURRENT_LANG, "Tooltip_Game_Links_Collapse");
 let localTooltipGameLinksExpand = await LOCALIZATION.localize(LOCALIZATION_JSON, CURRENT_LANG, "Tooltip_Game_Links_Expand");
 CREATE.createTooltipButton('._5vCM-W9orgY-', '._6Skb7ujdQCY-.Aq5NYlWgszU- .gEMzlQsynR0-', ['.zehnToggleGameLinks', '.zehnButton', '.zehnReveal'], toggleLinks, { activeTooltipText: localTooltipGameLinksCollapse, inactiveTooltipText: localTooltipGameLinksExpand }); // STICKY PLAYBAR
-CREATE.createTooltipButton('._5vCM-W9orgY-', '._3VQUewWB8g6Z5qB4C7dGFr.Rt1W3uXgXFk- .gEMzlQsynR0-', ['.zehnToggleGameLinks', '.zehnButton', '.zehnReveal'], toggleLinks, { activeTooltipText: localTooltipGameLinksCollapse, inactiveTooltipText: localTooltipGameLinksExpand }); // PLAYBAR
+CREATE.createTooltipButton('._5vCM-W9orgY-', '.CejrUD0B-k8-.Rt1W3uXgXFk- .gEMzlQsynR0-', ['.zehnToggleGameLinks', '.zehnButton', '.zehnReveal'], toggleLinks, { activeTooltipText: localTooltipGameLinksCollapse, inactiveTooltipText: localTooltipGameLinksExpand }); // PLAYBAR
 
 /* WRAP LOAD MORE --------------------------------------------------------------------------------------------------- */
 
@@ -360,7 +360,7 @@ REVEAL.revealInner('._2qaCGzBcyVI-');
 
 /* REVEAL LIBRARY PANELS -------------------------------------------------------------------------------------------- */
 
-REVEAL.addRevealClass('._3lDczhulqraStjCitLYJ1K.v-FPNUwrkrc-', [
+REVEAL.addRevealClass('.xOfwJtO8ewM--.v-FPNUwrkrc-', [
   '#zehnCollectionsWrapper' // ALL COLLECTIONS
 ], [
   'zehnRevealBorderOnly'
@@ -368,7 +368,7 @@ REVEAL.addRevealClass('._3lDczhulqraStjCitLYJ1K.v-FPNUwrkrc-', [
 
 REVEAL.revealSelf('#zehnCollectionsWrapper', { maskSize: 300,  requiresContentModePanel: true });
 
-REVEAL.addRevealClass('._3lDczhulqraStjCitLYJ1K.CZvESCz35WQ-', [
+REVEAL.addRevealClass('.xOfwJtO8ewM--.CZvESCz35WQ-', [
   '.eEyAzyXoyfA-' // COLLECTION
 ], [
   'zehnRevealBorderOnly'
@@ -376,7 +376,7 @@ REVEAL.addRevealClass('._3lDczhulqraStjCitLYJ1K.CZvESCz35WQ-', [
 
 REVEAL.revealSelf('.eEyAzyXoyfA-', { maskSize: 300,  requiresContentModePanel: true });
 
-REVEAL.addRevealClass('._3lDczhulqraStjCitLYJ1K.td8i5i5b0Hw-', [
+REVEAL.addRevealClass('.xOfwJtO8ewM--.td8i5i5b0Hw-', [
   '.J0tG1UwH-N8-', // SHOWCASES
   '.txLryFC2Jig-', // WHAT'S NEW
   '.E7wIk29vQGI-', // ADD SHELF
