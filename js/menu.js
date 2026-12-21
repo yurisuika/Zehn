@@ -49,15 +49,15 @@ FIND.findRootsAndTargets('.Steam_Root_Menu', '.n2n5yuvfD-s- .contextMenuItem:nth
 /* REVEAL NOTIFICATION MENU ----------------------------------------------------------------------------------------- */
 
 REVEAL.addRevealClass('.n2n5yuvfD-s-', [
-  '.QFW0BtI4l77AFmv1xLAkx', // ALL
-  '._3B8wRA4H7e_oSksYNqpSPv', // STANDARD
-  '._25gii5r23MmAqXvLZj24tK', // PINNED WEB
-  '._3k90ug209sE23xAMqcM74s' // PINNED DESKTOP
+  '._3GiOMfMgSIk-', // ALL
+  '.rnSSdvjnnIY-', // STANDARD
+  '.YR06jcjcqq0-', // PINNED WEB
+  '.N-3dV6EGIb0-' // PINNED DESKTOP
 ], [
   'zehnRevealRipple'
 ]);
 
-REVEAL.revealSelf('.QFW0BtI4l77AFmv1xLAkx');
-REVEAL.revealSelf('._3B8wRA4H7e_oSksYNqpSPv');
-REVEAL.revealSelf('._25gii5r23MmAqXvLZj24tK');
-REVEAL.revealSelf('._3k90ug209sE23xAMqcM74s');
+REVEAL.revealSelf('._3GiOMfMgSIk-');
+REVEAL.revealSelf('.rnSSdvjnnIY-');
+REVEAL.revealSelf('.YR06jcjcqq0-');
+REVEAL.revealSelf('.N-3dV6EGIb0-');

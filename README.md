@@ -178,4 +178,8 @@ Work in progress is also documented in the [Previews](https://github.com/yurisui
 ### Support and Community
 Head on over to [Support](https://github.com/yurisuika/Zehn/discussions/categories/support) if you need help!
 
-Join the new [Steam Group](https://steamcommunity.com/groups/zehntheme) and drop into the chat room!
+Join the new [Steam group](https://steamcommunity.com/groups/zehntheme) and drop into the chat room!
+
+Enter the [Matrix space](https://matrix.to/#/#yuri:4d2.org) if you like your communications decentralized!
+
+Also, the [Discord server](https://discord.gg/0zdNEkQle7Qg9C1H) is back open!

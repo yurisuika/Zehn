@@ -33,10 +33,10 @@ CREATE.createIconTextContainer('.Kpr1I0UjeI8-', '._6zj1EJeADnw-', ['.zehnClock']
 
 /* MOVE BROWSER TABS INTO TITLEBAR ---------------------------------------------------------------------------------- */
 
-MOVE.moveElement('._1UJDmU3N-pkv7oTJ_Zf9nK', '.TabbedPopupBrowser .TitleBar.title-area', [
+MOVE.moveElement('._68Ebf3RFJvI-', '.TabbedPopupBrowser .TitleBar.title-area', [
   '.bJe5vGhEE30-' // BROWSER TABS
 ], { placement: 'prepend' });
-MOVE.moveElement('._1UJDmU3N-pkv7oTJ_Zf9nK', '.OverlayBrowser_Browser .TitleBar.title-area', [
+MOVE.moveElement('._68Ebf3RFJvI-', '.OverlayBrowser_Browser .TitleBar.title-area', [
   '.bJe5vGhEE30-' // BROWSER TABS
 ], { placement: 'prepend' });
 

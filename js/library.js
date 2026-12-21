@@ -29,7 +29,7 @@ TOGGLE.toggleClassWithPresence('.-HhHG-lwjG4-', '.sVA9AvgOey4-', '.P2OaKYhATRA-'
 TOGGLE.toggleClassWithPresence('.-HhHG-lwjG4-', '.sVA9AvgOey4-', '.kBw3oxuz7a0-', 'zehnDownloadsOpened');
 TOGGLE.toggleClassWithPresence('.-HhHG-lwjG4-', '.sVA9AvgOey4-', '.MillenniumSettings', 'zehnMillenniumOpened');
 TOGGLE.toggleClassWithPresence('.-HhHG-lwjG4-', '.sVA9AvgOey4-', '.Lh7dHPO6x9M-', 'zehnStickyHeader');
-TOGGLE.toggleClassWithPresence('.-HhHG-lwjG4-', '.sVA9AvgOey4-', '._3WJCt_OkjPA6npxOtguSt5', 'zehnLibraryOpened');
+TOGGLE.toggleClassWithPresence('.-HhHG-lwjG4-', '.sVA9AvgOey4-', '.Bxv-rzq11qA-', 'zehnLibraryOpened');
 
 /* TOGGLE GAME PAGE CLASSES BASED ON WHAT SECTIONS ARE AVAILABLE ---------------------------------------------------- */
 
@@ -226,7 +226,7 @@ MOVE.moveElement('.-HhHG-lwjG4-', '.jMO7czlJARs-', [
 ]);
 MOVE.moveElement('.-HhHG-lwjG4-', '.M0pBDlYp5GI-', [
   '._3xhtNXCYjsk-', // SIDEBAR BUTTON LIBRARY
-  '._2CEKFex6JMsAse2lqMMjUp', // SIDEBAR BUTTON COLLECTIONS
+  '.YNaQwPd6Wdg-', // SIDEBAR BUTTON COLLECTIONS
   '.-yCjeuJalIE- ._7U251swWt7s-' // FILTER CONTROLS
 ]);
 
@@ -294,7 +294,7 @@ CREATE.createWrapper('.LmpzkV3uH7w-', '.v-FPNUwrkrc-', ['#zehnCollectionsWrapper
 REVEAL.addRevealClass('._74kpZ34FrZw-', [
   '.n7fIWmm1pdM-', // SCROLL UP
   '._3xhtNXCYjsk- .B9s47JCLQwQ-', // LIBRARY
-  '._2CEKFex6JMsAse2lqMMjUp .B9s47JCLQwQ-', // COLLECTIONS
+  '.YNaQwPd6Wdg- .B9s47JCLQwQ-', // COLLECTIONS
   '._7U251swWt7s-' // FILTERS (LINUX, SORT BY, READY TO PLAY)
 ]);
 
@@ -413,8 +413,8 @@ REVEAL.addRevealClass('.e7kJUePEtDg-.Rj-AgYx4Awo-', [
   '.oFIS05jaupg-.Mxxx6HdqW6Q-.jRZeqtrOngw-', // ADD TO FEED
   '.BGEtRLmyj4E-', // ACTIVITY SECTION
   '.zehnLoad', // LOAD MORE
-  '._7Ul8rpgfZss-._2dnxv1f3olKbOSmfSFezvJ', // OFFLINE MODE
-  '._7Ul8rpgfZss-._1TGl52GwsFQg3CXUYvThP-', // NON STEAM GAME
+  '._7Ul8rpgfZss-._5UPRr10HRlY-', // OFFLINE MODE
+  '._7Ul8rpgfZss-.Mt-q5bmB8q4-', // NON STEAM GAME
   '.htWNfomNmC8-', // NO ACTIVITY
   '._5atyWeN2Qw4-', // LOADING
   '.zt9a8XZk-Pw- .QSzEGEIcc1s-', // EMD OF FEED
@@ -437,8 +437,8 @@ REVEAL.revealSelf('.zehnNews', { maskSize: 300,  requiresContentModePanel: true 
 REVEAL.revealSelf('.oFIS05jaupg-.Mxxx6HdqW6Q-.jRZeqtrOngw-', { maskSize: 300,  requiresContentModePanel: true });
 REVEAL.revealSelf('.BGEtRLmyj4E-', { maskSize: 300,  requiresContentModePanel: true });
 REVEAL.revealSelf('.zehnLoad', { maskSize: 300,  requiresContentModePanel: true });
-REVEAL.revealSelf('._7Ul8rpgfZss-._2dnxv1f3olKbOSmfSFezvJ', { maskSize: 300,  requiresContentModePanel: true });
-REVEAL.revealSelf('._7Ul8rpgfZss-._1TGl52GwsFQg3CXUYvThP-', { maskSize: 300,  requiresContentModePanel: true });
+REVEAL.revealSelf('._7Ul8rpgfZss-._5UPRr10HRlY-', { maskSize: 300,  requiresContentModePanel: true });
+REVEAL.revealSelf('._7Ul8rpgfZss-.Mt-q5bmB8q4-', { maskSize: 300,  requiresContentModePanel: true });
 REVEAL.revealSelf('.htWNfomNmC8-', { maskSize: 300,  requiresContentModePanel: true });
 REVEAL.revealSelf('._5atyWeN2Qw4-', { maskSize: 300,  requiresContentModePanel: true });
 REVEAL.revealSelf('.zt9a8XZk-Pw- .QSzEGEIcc1s-', { maskSize: 300,  requiresContentModePanel: true });
