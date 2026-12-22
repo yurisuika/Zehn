@@ -2,8 +2,37 @@
 
 .DeckVerifiedModalDialogClient {
 
+  .DialogContent._DialogLayout {
+    background: transparent !important;
+    border: none !important;
+    overflow: hidden !important;
+  }
+
+  // MAKE OVERFLOW VISIBLE SO WE CAN SEE THE TITLE MOVED INTO TITLEBAR
   .DialogContent_InnerWidth {
     min-width: 100% !important;
+    overflow: visible !important;
+  }
+
+  // OUTER PADDING TO REMOVE
+  .Z8zypUObkYE-._57zTbik3FTE-._2bMiEsk5eQU- {
+    padding: 0px !important;
+    margin: 0px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    overflow: visible !important;
+
+    &::before,
+    &::after {
+      display: none !important;
+    }
+
+    ._1GTC22hSCmY- {
+      max-width: unset !important;
+
+      // TEXT (CONTTAINS THE STUFF BELOW
+      .CT05Js5REus- {}
+    }
   }
 
   // BODY
@@ -16,7 +45,7 @@
     .tlFgqgPT5b8- {
       padding: var(--zehn-size-titlebar-text-padding) !important;
       position: absolute;
-      top: 0px !important;
+      top: calc(-1 * var(--zehn-size-titlebar)) !important;
       left: 0px !important;
       line-height:  var(--zehn-size-titlebar) !important;
       gap: var(--zehn-size-spacing-xs) !important;
@@ -67,7 +96,7 @@
 
     // SEPARATOR
     .BlWeoXRF0aE- {
-      margin-bottom: var(--zehn-size-dialog-paragraph-gap) !important;
+      margin-bottom: var(--zehn-size-dialog-gap) !important;
       margin-top: var(--zehn-size-dialog-gap) !important;
       height: var(--zehn-size-separator) !important;
       background-color: var(--zehn-color-separator) !important;
@@ -96,9 +125,155 @@
       ._00kSG69QbjI- {
         padding: 0px !important;
         font-size: italic !important;
-        color: var(--zehn-color-text3) !important;
-        font-size: var(--zehn-size-14) !important;
+        color: var(--zehn-color-text-description) !important;
+        font-size: var(--zehn-size-text-description) !important;
         font-weight: var(--zehn-weight-normal) !important;
+      }
+    }
+
+    // FPS STATUS
+    .uboNutS5k7k- {
+      color: var(--zehn-color-text-body) !important;
+      font-size: var(--zehn-size-text-body) !important;
+
+      // DIVIDER
+      .ZAn1-qmM-Iw- {
+        margin-bottom: var(--zehn-size-dialog-gap) !important;
+        margin-top: var(--zehn-size-dialog-gap) !important;
+        height: var(--zehn-size-separator) !important;
+        background-color: var(--zehn-color-separator) !important;
+      }
+
+      // TEXT
+      ._31u9Wgg0oro- {
+
+        // TOP TEXT
+        .m9cG66kvPgg- {
+
+          // FPS
+          .WGUFkBLPn8E- {
+            color: var(--zehn-color-text-body) !important;
+            font-weight: var(--zehn-weight-thickest) !important;
+          }
+
+          // COLLAPSER ICON
+          svg.heKA7rr02xo- {
+            margin: 0px !important;
+            margin-left: var(--zehn-size-icon-gap) !important;
+            width: var(--zehn-size-icon-md) !important;
+            height: var(--zehn-size-icon-md) !important;
+            background-color: var(--collapser-color) !important;
+            mask-repeat: no-repeat !important;
+            mask-position: center !important;
+            mask-size: var(--zehn-size-icon-sm) !important;
+            -webkit-mask-image: var(--zehn-icon-chevron-down-thick) !important;
+            --collapser-color: var(--zehn-color-collapser);
+
+            &:hover {
+              --collapser-color: var(--zehn-color-collapser-hover);
+            }
+
+            &:active {
+              --collapser-color: var(--zehn-color-collapser-active);
+            }
+
+            * { display: none !important; }
+          }
+        }
+
+        // UPDATED DATE
+        .HKN5tcQd-XE- {
+          color: var(--zehn-color-text-description) !important;
+          font-size: var(--zehn-size-text-description-small) !important;
+        }
+      }
+    }
+  }
+}
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+
+
+
+
+
+
+// FPS GRAPH ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+// CONTAINER
+.WFe7p-8r4T4- {
+  border-radius: var(--zehn-size-dialog-inset-radius) !important;
+  background: var(--zehn-color-dialog-inset) !important;
+  padding: var(--zehn-size-dialog-inset-padding) !important;
+  margin-top: var(--zehn-size-dialog-gap) !important;
+
+  // LOWER TEXT
+  ._5sgfQl5H11I- {
+    padding: 0px !important;
+    color: inherit !important;
+
+    // SECTION HEADER
+    .ifxfOQVR6MY- {
+      color: var(--zehn-color-text-section-header) !important;
+      font-weight: var(--zehn-weight-normal) !important;
+      font-size: var(--zehn-size-text-section-header) !important;
+      line-height: var(--zehn-size-setting-section-header) !important;
+      padding-bottom: var(--zehn-size-dialog-gap) !important;
+    }
+
+    // TEXT BLOCKS
+    .nPQe387f344- {
+      gap: var(--zehn-size-dialog-paragraph-gap) !important;
+    }
+
+    // GRAPH
+    .nK2pFw6yu3o- {
+
+      // VERTICAL Y AXIS TEXT
+      .nzXI4r-KhTY- {
+        color: var(--zehn-color-text-description) !important;
+        font-weight: var(--zehn-weight-normal) !important;
+        font-size: var(--zehn-size-text-description) !important;
+        position: absolute;
+        top: 40%;
+        left: -30px;
+        transform: rotate(270deg);
+      }
+
+      .recharts-layer.recharts-cartesian-axis.recharts-xAxis.xAxis line,
+      .recharts-layer.recharts-cartesian-axis.recharts-yAxis.yAxis line,
+      .recharts-cartesian-axis-line {
+        stroke: var(--zehn-color-separator) !important;
+      }
+
+      .recharts-cartesian-grid-horizontal line {
+        stroke: var(--zehn-color-separator) !important;
+      }
+
+      .recharts-rectangle {
+        fill: var(--zehn-color-accent) !important;
+      }
+
+      .recharts-cartesian-axis-tick-line {
+        stroke: var(--zehn-color-separator) !important;
+      }
+
+      .recharts-text.recharts-cartesian-axis-tick-value {
+        color: var(--zehn-color-text-description) !important;
+        font-weight: var(--zehn-weight-normal) !important;
+        font-size: var(--zehn-size-text-description-small) !important;
+        fill: var(--zehn-color-text-description) !important;
+      }
+
+      .recharts-text.recharts-label {
+        color: var(--zehn-color-text-description) !important;
+        font-weight: var(--zehn-weight-normal) !important;
+        font-size: var(--zehn-size-text-description) !important;
+        fill: var(--zehn-color-text-description) !important;
       }
     }
   }
